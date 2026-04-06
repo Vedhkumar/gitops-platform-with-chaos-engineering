@@ -1,0 +1,38 @@
+# Terraform local working directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files (often contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Terraform plan output files
+*.tfplan
+*.plan
+
+# Terraform crash and override files
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Backend config files passed to terraform init -backend-config
+backend.hcl
+backend/*.hcl
+
+# Environment and secret files
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
